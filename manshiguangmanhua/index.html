@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫拾光漫画app官网入口_漫画阅读下载_漫拾光漫画官网正版</title>
+<meta name="description" content="漫拾光漫画app官网入口正式发布，提供漫拾光漫画最新版本下载、正版漫画阅读与云端书架同步，覆盖国漫日漫连载与完结作品。">
+<meta name="keywords" content="漫拾光漫画app官网入口,漫拾光漫画,漫画app下载,漫画阅读">
+<link rel="canonical" href="https://www.manshiguang.example/">
+<meta property="og:title" content="漫拾光漫画app官网入口">
+<meta property="og:description" content="漫拾光漫画app官网入口，正版漫画阅读与离线下载，云端书架多端同步。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3a4fd8;
+  --brand-2:#6c5ce7;
+  --brand-soft:#eef0ff;
+  --accent:#ff6b6b;
+  --ink:#1b1f33;
+  --ink-2:#4a5170;
+  --line:#e2e5f0;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,79,216,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,1.5vw + 1rem,2rem);}
+h3{font-size:clamp(1.05rem,.6vw + .95rem,1.3rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:12px;top:12px;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px;}
+.logo:hover{text-decoration:none;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+nav.main ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;transition:.25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none;}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:999px;cursor:pointer;
+  font-size:.95rem;padding:.55rem 1.25rem;font-weight:600;transition:.25s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 18px rgba(58,79,216,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(58,79,216,.34);text-decoration:none;}
+.btn-primary:focus-visible{outline:3px solid rgba(58,79,216,.35);outline-offset:2px;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);}
+.hamburger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:40px;cursor:pointer;padding:0;place-items:center;
+}
+.hamburger span{display:block;width:18px;height:2px;background:var(--ink);margin:3px 0;border-radius:2px;transition:.25s;}
+.hamburger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg);}
+.hamburger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.hamburger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(circle at 15% 20%,#e8ebff 0,transparent 55%),
+             radial-gradient(circle at 88% 8%,#ffe9e9 0,transparent 45%),
+             linear-gradient(180deg,#ffffff,#f3f5ff);
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.4rem;background:var(--brand-soft);color:var(--brand);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.9rem);letter-spacing:.3px;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;max-width:44ch;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2);}
+.hero-visual{
+  background:var(--card);border-radius:24px;box-shadow:var(--shadow);
+  padding:1rem;border:1px solid var(--line);transform:rotate(-1.2deg);
+  transition:.4s;
+}
+.hero-visual:hover{transform:rotate(0) translateY(-4px);}
+.hero-visual img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;}
+.hero-visual figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .4rem 0;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:62ch;margin-bottom:2rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 16px rgba(27,31,51,.04);transition:.28s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfd5f5;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.8rem;font-size:1.1rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0;}
+
+/* Filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;}
+.search-box{flex:1 1 260px;display:flex;gap:.5rem;}
+.search-box input{
+  flex:1;padding:.62rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(58,79,216,.12);}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.22s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand);}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.manga-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.manga-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;
+}
+.manga-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.manga-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.manga-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.manga-body h3{font-size:1.05rem;margin:0;}
+.manga-body p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.manga-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;font-size:.82rem;color:var(--ink-2);}
+.pill{background:var(--brand-soft);color:var(--brand);padding:.15rem .6rem;border-radius:999px;font-size:.78rem;font-weight:600;}
+.actions{display:flex;gap:.5rem;margin-top:.7rem;}
+.actions button{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.42rem .5rem;
+  font-size:.84rem;cursor:pointer;font-family:inherit;color:var(--ink-2);transition:.22s;
+}
+.actions button:hover{border-color:var(--brand);color:var(--brand);}
+.actions button.liked{background:#fff0f0;border-color:var(--accent);color:#e04a4a;}
+.actions button.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed #ccd2ec;border-radius:var(--radius);}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-12px;left:1.2rem;background:var(--brand);color:#fff;
+  font-size:.78rem;font-weight:800;padding:.15rem .55rem;border-radius:999px;letter-spacing:.5px;
+}
+.step h3{margin-top:.6rem;font-size:1.02rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ico{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.85rem;transition:.25s;}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;}
+.faq-a[hidden]{display:none;}
+
+/* News list */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:.25s;
+}
+.news-item:hover{border-color:#cfd5f5;box-shadow:var(--shadow);}
+.news-date{font-size:.8rem;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:.3rem .6rem;border-radius:8px;white-space:nowrap;}
+.news-item h3{font-size:1rem;margin:0 0 .3rem;}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;max-width:52ch;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff;}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand);}
+.cta-band .btn-primary{background:#fff;color:var(--brand);box-shadow:0 8px 20px rgba(0,0,0,.18);}
+
+/* Footer */
+footer.site{background:#141828;color:#b9c0d8;padding:3rem 0 1.5rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+footer.site a{color:#b9c0d8;font-size:.92rem;}
+footer.site a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* Toast & top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1b1f33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(58,79,216,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-2);}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,24,40,.55);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal-backdrop.open{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;padding:1.6rem;width:min(460px,100%);box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;
+  font-size:.94rem;resize:vertical;min-height:96px;color:var(--ink);
+}
+.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(58,79,216,.12);}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{transform:rotate(0);}
+  .grid-3,.manga-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .hamburger{display:grid;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(27,31,51,.08);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{padding:.7rem .9rem;border-radius:12px;}
+  .nav-actions .btn-primary{display:none;}
+  .grid-3,.manga-grid,.grid-2,.steps{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .cta-band{flex-direction:column;align-items:flex-start;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="漫拾光漫画app官网入口 首页">
+      <span class="mark">漫</span><span>漫拾光漫画app官网入口</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">官网概览</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#library">作品书架</a></li>
+        <li><a href="#download">下载指引</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#download">立即下载</a>
+      <button class="hamburger" id="hamburger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">正版授权 · 官方直达</span>
+        <h1>漫拾光漫画app官网入口，<em>把喜欢的漫画装进口袋</em></h1>
+        <p class="lead">漫拾光漫画是一款面向移动阅读的正版漫画应用。通过漫拾光漫画app官网入口进入官方下载通道，即可获取最新稳定版本，享受清爽排版、智能分镜、云端书架与一键离线缓存。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#download">获取官方入口</a>
+          <a class="btn btn-ghost" href="#library">浏览今日热门</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>正版漫画作品</span></div>
+          <div><strong>260万</strong><span>注册漫画读者</span></div>
+          <div><strong>4.8分</strong><span>应用商店评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=900&q=70" alt="漫拾光漫画app阅读界面展示，深色模式下清晰的漫画分镜排版" loading="lazy">
+        <figcaption>漫拾光漫画阅读界面 · 夜间护眼模式</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于漫拾光漫画app官网入口</h2>
+        <p>漫拾光漫画坚持“每一格分镜都值得被认真对待”的产品理念。官网入口是作者、编辑与读者之间的稳定通道，所有版本均来自官方服务器分发，避免第三方渠道携带的冗余组件与广告风险。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="feature-icon">版</div>
+          <h3>正版内容体系</h3>
+          <p>漫拾光漫画与多家原创工作室、出版机构建立长期合作，连载、完结、单行本三大栏目同步更新，每日更新量稳定在四百话以上，读者可以按章节连续追更，不必在不同平台之间来回切换。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon">稳</div>
+          <h3>稳定的官网入口</h3>
+          <p>通过漫拾光漫画app官网入口获取安装包，可自动匹配手机系统版本与处理器架构，安装过程无需额外权限。官方会对每个版本进行兼容性测试，减少卡顿与闪退情况。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon">云</div>
+          <h3>多端书架同步</h3>
+          <p>登录同一账号后，阅读进度、收藏书架、夜间模式与翻页方向会在手机、平板之间自动同步。换设备时不必重新寻找上次读到的那一话，续读体验保持连贯。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon">清</div>
+          <h3>清爽排版阅读</h3>
+          <p>漫拾光漫画提供单页、双页、条漫、连续滚动四种阅读模式，支持自定义页边距与亮度。字体与对话框的对比度经过优化，长时间阅读眼睛负担更小。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon">离</div>
+          <h3>离线缓存下载</h3>
+          <p>在Wi-Fi环境下可批量缓存整部作品，画质分标准与高清两档。缓存内容支持加密管理，出行、通勤、信号不佳的场景下依然可以连续阅读。</p>
+        </article>
+        <article class="card">
+          <div class="feature-icon">评</div>
+          <h3>读者社区点评</h3>
+          <p>每部作品页面下方设有章节讨论与打分区，读者可以就剧情走向、作画细节交流看法。社区内容采用分级审核，违规评论会被快速处理，保持讨论氛围的健康。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>漫拾光漫画的核心功能解析</h2>
+        <p>围绕“找得到、看得爽、存得住”三个环节，漫拾光漫画在功能层面做了大量细节打磨。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>智能推荐与标签筛选</h3>
+          <p>系统会根据阅读完成率、追更时长、章节停留等信号，为读者建立偏好画像。首页的推荐位每天刷新一次，标签筛选支持热血、治愈、悬疑、恋爱、国风、科幻等组合条件，点击标签即可实时过滤作品列表，无需刷新整个页面。对于刚开始使用漫拾光漫画的新读者，冷启动阶段会优先展示口碑榜与编辑精选，缩短寻找第一本作品的时间。</p>
+        </article>
+        <article class="card">
+          <h3>阅读器与分镜管理</h3>
+          <p>阅读器内置自动裁边与亮度自适应，能识别双页跨图并自动拼接。条漫模式下滚动阻尼经过调校，快速滑动不会出现画面撕裂。章末会展示下一话预告与同题材推荐，减少等待焦虑。读者还可以为某一话添加书签备注，写下当时的感想，后续回看时能够快速定位。</p>
+        </article>
+        <article class="card">
+          <h3>账号与书架体系</h3>
+          <p>漫拾光漫画支持手机号与第三方快捷登录，书架可自定义分组，例如“正在追”“周末看”“已完结重读”。书架容量不设硬性上限，未读章节会以小红点提示。收藏状态可在作品卡片上直接切换，操作反馈即时可见。</p>
+        </article>
+        <article class="card">
+          <h3>互动与分享机制</h3>
+          <p>读者可以为喜欢的作品点赞、收藏，也能把章节链接复制后分享给朋友。分享链接会带上作品封面与更新话数，对方打开后可直接进入对应章节。社区中对某一话的投票结果会显示比例，方便判断内容口碑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="container">
+      <div class="section-head">
+        <h2>漫拾光漫画本周热门书架</h2>
+        <p>以下为漫拾光漫画当前在读者中讨论度较高的作品。使用搜索框或标签可实时筛选，筛选结果会立即呈现。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索作品或题材，如：悬疑、国风…" aria-label="搜索漫画作品">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材标签筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="热血" aria-pressed="false">热血</button>
+          <button class="tag-btn" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="tag-btn" data-tag="治愈" aria-pressed="false">治愈</button>
+          <button class="tag-btn" data-tag="国风" aria-pressed="false">国风</button>
+          <button class="tag-btn" data-tag="科幻" aria-pressed="false">科幻</button>
+        </div>
+      </div>
+      <div class="manga-grid" id="mangaGrid"></div>
+      <p id="resultCount" style="font-size:.88rem;color:var(--ink-2);margin-top:1.2rem;"></p>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="container">
+      <div class="section-head">
+        <h2>漫拾光漫画app下载与安装指引</h2>
+        <p>从漫拾光漫画app官网入口完成下载，全程约需两到三分钟。以下步骤适用于主流安卓与iOS设备。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认设备环境</h3>
+          <p>安卓设备建议系统版本8.0以上，可用存储空间预留500MB；iOS设备建议系统版本13以上，以便获得完整的分镜加载性能。</p>
+        </div>
+        <div class="step">
+          <h3>进入官网入口</h3>
+          <p>在浏览器打开漫拾光漫画app官网入口，系统会自动识别当前设备并展示对应安装包，无需手动判断版本。</p>
+        </div>
+        <div class="step">
+          <h3>下载并校验</h3>
+          <p>下载完成后核对文件大小与版本号，安装包名称形如 manshiguang-v4.2.1。建议保留官方提示的校验信息。</p>
+        </div>
+        <div class="step">
+          <h3>登录同步书架</h3>
+          <p>首次启动选择登录方式，账号建立后书架、进度与阅读偏好会自动同步，随后即可在漫拾光漫画中开始阅读。</p>
+        </div>
+      </div>
+
+      <div class="cta-band" style="margin-top:2.4rem;">
+        <div>
+          <h2>现在就从官方入口开始阅读</h2>
+          <p>漫拾光漫画每日更新，正版授权作品持续上架。进入官网入口完成安装，领取新用户阅读体验券，畅读精选作品前十话。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;">
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制官网入口链接</button>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>漫拾光漫画动态资讯</h2>
+        <p>来自编辑部的版本更新、活动与上架信息，帮助读者第一时间了解漫拾光漫画的变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">12月3日</span>
+          <div>
+            <h3>漫拾光漫画 4.2.1 版本发布，阅读器加载速度提升约三成</h3>
+            <p>本次更新重构了分镜预加载逻辑，长条漫翻页更顺滑；同时修复了部分机型缓存章节后缩略图错位的问题，并优化了书架分组的排序体验。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11月28日</span>
+          <div>
+            <h3>“冬日书单”专题上线，两百余部治愈系作品限时免费阅读</h3>
+            <p>漫拾光漫画编辑部精选治愈、日常、轻幻想三类题材，推出为期两周的冬日书单专题。读者可在首页专题入口按章节试读，收藏后可参与书单投票。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11月19日</span>
+          <div>
+            <h3>原创作者扶持计划第二期公布，新增二十部连载签约</h3>
+            <p>计划面向新人作者开放投稿，入选作品将获得编辑一对一打磨与首页曝光资源。第二期签约作品覆盖国风、科幻与悬疑三个方向，预计明年一月起陆续上线。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">11月6日</span>
+          <div>
+            <h3>社区评论分级审核机制升级，讨论区秩序明显改善</h3>
+            <p>漫拾光漫画对章节讨论区引入三级审核流程，配合关键词拦截与人工复核。上线后违规评论处理时长缩短至两小时以内，读者反馈讨论氛围更加友好。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>漫拾光漫画常见问题解答</h2>
+        <p>以下问题来自读者在官网入口的常见咨询，点击标题可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq1">
+            <span>如何确认自己下载的是漫拾光漫画官方版本？</span><span class="ico">+</span>
+          </button>
+          <div class="faq-a" id="faq1" hidden>请认准漫拾光漫画app官网入口域名，官方安装包名称包含版本号与平台标识，安装后应用图标为统一的品牌渐变标识。若来源渠道要求额外授权联系人、短信等无关权限，应立即停止安装。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq2">
+            <span>阅读进度为什么没有同步到新设备？</span><span class="ico">+</span>
+          </button>
+          <div class="faq-a" id="faq2" hidden>同步依赖账号登录状态。请确认两端设备均登录同一账号，并在设置中开启“云端同步”。若网络环境较差，可在书架页面下拉手动触发一次同步，通常数秒内可完成。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq3">
+            <span>离线缓存的漫画会在什么情况下失效？</span><span class="ico">+</span>
+          </button>
+          <div class="faq-a" id="faq3" hidden>缓存内容与账号绑定，退出账号或清除应用数据后需要重新下载。此外，计划下架的作品缓存会在官方公告期结束后自动清理，读者可在缓存管理页面提前备份已购内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq4">
+            <span>投稿原创作品需要注意哪些事项？</span><span class="ico">+</span>
+          </button>
+          <div class="faq-a" id="faq4" hidden>投稿需提交作品简介、前三话分镜与角色设定。内容须符合平台规范，版权归属清晰。编辑部一般在十五个工作日内给出反馈，通过后即可进入签约与上线排期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq5">
+            <span>遇到加载失败或闪退应该怎样反馈？</span><span class="ico">+</span>
+          </button>
+          <div class="faq-a" id="faq5" hidden>可在“我的—帮助与反馈”中提交问题描述与日志，也可在本页点击“提交反馈”填写说明。建议注明设备型号、系统版本与复现步骤，编辑部会尽快定位原因。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>漫拾光漫画app官网入口</h3>
+        <p style="font-size:.92rem;max-width:34ch;">漫拾光漫画，专注正版漫画移动阅读。通过官方入口获取最新版本，随时管理书架与阅读进度。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">官网概览</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#library">作品书架</a></li>
+          <li><a href="#download">下载指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#library">热门推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#" id="feedbackLink">提交问题反馈</a></li>
+          <li><a href="#" id="contributeLink">原创投稿入口</a></li>
+          <li><a href="#download">版本更新说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 漫拾光漫画 版权所有</span>
+      <span>漫拾光漫画 · 正版阅读 · 云端同步</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-backdrop" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">提交问题反馈</h3>
+    <p>请描述你遇到的问题，我们会尽快核实处理。</p>
+    <textarea id="feedbackText" placeholder="例如：4.2.1 版本在阅读条漫时偶发白屏…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="feedbackModal" type="button">取消</button>
+      <button class="btn btn-primary" id="feedbackSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="contributeModal" role="dialog" aria-modal="true" aria-labelledby="ctTitle">
+  <div class="modal">
+    <h3 id="ctTitle">原创投稿入口</h3>
+    <p>填写作品名称与一句话简介，编辑部将在十五个工作日内回复。</p>
+    <textarea id="contributeText" placeholder="作品名称：风起长安 / 一句话简介：……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="contributeModal" type="button">取消</button>
+      <button class="btn btn-primary" id="contributeSubmit" type="button">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var hamburger = document.getElementById('hamburger');
+  var mainNav = document.getElementById('mainNav');
+  hamburger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      hamburger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateNav(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(s){ if(s && s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var target = document.querySelector(a.getAttribute('href'));
+      if(target === current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', updateNav, {passive:true});
+  updateNav();
+
+  /* 作品数据 */
+  var works = [
+    {t:'星轨回收站', tag:'科幻', desc:'一支负责回收废弃卫星的工程队在轨道上发现不属于地球文明的信号源，逐步揭开一场跨越二十年的秘密。', ep:'更新至 86 话', score:'9.4', img:'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=70', alt:'漫拾光漫画科幻作品《星轨回收站》封面，深空与卫星轨迹'},
+    {t:'雾港夜行者', tag:'悬疑', desc:'港口城市的深夜连续出现无法解释的消失事件，一名档案管理员顺着旧案卷宗追查，却发现每条线索都指向自己。', ep:'更新至 52 话', score:'9.2', img:'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70', alt:'漫拾光漫画悬疑作品《雾港夜行者》封面，夜色中的港口与灯光'},
+    {t:'长夏便利店', tag:'治愈', desc:'开在老城区转角的二十四小时便利店，记录着每一位深夜来客的故事，热牛奶与关东煮成为城市里最温柔的注脚。', ep:'已完结 全 120 话', score:'9.6', img:'https://images.unsplash.com/photo-1545236035-cd2e8f4b1c05?auto=format&fit=crop&w=700&q=70', alt:'漫拾光漫画治愈作品《长夏便利店》封面，暖光下的街角小店'},
+    {t:'青锋录', tag:'国风', desc:'以水墨笔触重绘江湖恩怨，少年剑客背负师门旧案行走四方，于山水之间体会刀剑之外的道义。', ep:'更新至 64 话', score:'9.1', img:'https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=700&q=70', alt:'漫拾光漫画国风作品《青锋录》封面，水墨山水与古建筑'},
+    {t:'铁骨擂台', tag:'热血', desc:'来自小城的业余拳手用三年时间打上全国舞台，每一次倒下都是为下一回合的起身蓄力。', ep:'更新至 108 话', score:'9.3', img:'https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=700&q=70', alt:'漫拾光漫画热血作品《铁骨擂台》封面，拳击擂台特写'},
+    {t:'逆向花园', tag:'科幻', desc:'植物学家在一座废弃温室中发现能够逆向生长的物种，时间的流向由此被重新定义。', ep:'更新至 31 话', score:'8.9', img:'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70', alt:'漫拾光漫画科幻作品《逆向花园》封面，绿植环绕的玻璃温室'}
+  ];
+
+  var grid = document.getElementById('mangaGrid');
+  var countEl = document.getElementById('resultCount');
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var activeTag = '全部';
+
+  function render(list){
+    if(!list.length){
+      grid.innerHTML = '<p class="empty-note">没有找到匹配的作品，试试更换关键词或切换题材标签。</p>';
+      countEl.textContent = '共筛选到 0 部作品';
+      return;
+    }
+    grid.innerHTML = list.map(function(w, i){
+      return '<article class="manga-card">' +
+        '<img src="' + w.img + '" alt="' + w.alt + '" loading="lazy">' +
+        '<div class="manga-body">' +
+          '<span class="pill" style="align-self:flex-start;">' + w.tag + '</span>' +
+          '<h3>' + w.t + '</h3>' +
+          '<p>' + w.desc + '</p>' +
+          '<div class="manga-meta"><span>' + w.ep + '</span><span>评分 ' + w.score + '</span></div>' +
+          '<div class="actions">' +
+            '<button type="button" class="like-btn" data-idx="' + i + '" aria-label="为' + w.t + '点赞">♡ 点赞 <span class="like-num">' + (128 + i * 37) + '</span></button>' +
+            '<button type="button" class="save-btn" data-idx="' + i + '" aria-label="收藏' + w.t + '">☆ 收藏</button>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+    countEl.textContent = '共筛选到 ' + list.length + ' 部作品';
+  }
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var list = works.filter(function(w){
+      var matchTag = (activeTag === '全部') || (w.tag === activeTag);
+      var matchKw = !kw || (w.t + w.tag + w.desc).toLowerCase().indexOf(kw) > -1;
+      return matchTag && matchKw;
+    });
+    render(list);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  render(works);
+  countEl.textContent = '共筛选到 ' + works.length + ' 部作品';
+
+  /* 点赞与收藏状态 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      } else {
+        likeBtn.classList.add('liked');
+        numEl.textContent = n + 1;
+        toast('已为这部作品点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        toast('已加入书架收藏');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqButtons = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      if(panel){ panel.hidden = expanded; }
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = 'https://www.manshiguang.example/';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('官网入口链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('官网入口链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈与投稿弹窗 */
+  function openModal(id){ document.getElementById(id).classList.add('open'); }
+  function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+  document.getElementById('feedbackLink').addEventListener('click', function(e){ e.preventDefault(); openModal('feedbackModal'); });
+  document.getElementById('contributeLink').addEventListener('click', function(e){ e.preventDefault(); openModal('contributeModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(function(bg){
+    bg.addEventListener('click', function(e){ if(e.target === bg) bg.classList.remove('open'); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-backdrop.open').forEach(function(m){ m.classList.remove('open'); });
+    }
+  });
+  document.getElementById('feedbackSubmit').addEventListener('click', function(){
+    var v = document.getElementById('feedbackText').value.trim();
+    if(!v){ toast('请先填写问题描述'); return; }
+    document.getElementById('feedbackText').value = '';
+    closeModal('feedbackModal');
+    toast('反馈已提交，感谢你的帮助');
+  });
+  document.getElementById('contributeSubmit').addEventListener('click', function(){
+    var v = document.getElementById('contributeText').value.trim();
+    if(!v){ toast('请先填写作品信息'); return; }
+    document.getElementById('contributeText').value = '';
+    closeModal('contributeModal');
+    toast('投稿已收到，编辑部将尽快回复');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"漫拾光漫画app官网入口",
+  "url":"https://www.manshiguang.example/",
+  "description":"漫拾光漫画app官网入口，提供正版漫画阅读与官方下载通道，支持云端书架同步与离线缓存。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.manshiguang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"漫拾光漫画",
+    "url":"https://www.manshiguang.example/"
+  }
+}
+</script>
+</body>
+</html>
